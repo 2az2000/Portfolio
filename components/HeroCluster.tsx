@@ -104,9 +104,8 @@ export function HeroCluster() {
       <RailCell
         label={t.hero.rail.latest}
         className="border-s border-t lg:border-t-0"
-        // A placeholder "#" href (Face Age has no public URL yet) would be a
-        // link that goes nowhere, so the cell stays plain text until there is
-        // something real to open.
+        // A placeholder "#" href would be a link that goes nowhere, so the
+        // cell stays plain text until there is something real to open.
         href={latestHost ? latest.href : undefined}
       >
         <p className="flex items-center gap-1.5 text-base leading-snug text-ink transition-colors duration-fast ease-brand group-hover:text-violet-soft">

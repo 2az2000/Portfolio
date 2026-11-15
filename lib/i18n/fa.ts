@@ -48,6 +48,7 @@ export const fa: Dictionary = {
         description:
           "اپ‌استور جایگزین ایرانی برای iOS و اندروید که اپ‌های وب‌ویو-محور رو بدون Apple ID توزیع می‌کنه. کدبیس قبلی با کلاس‌کامپوننت‌های React نوشته شده بود؛ کل فرانت‌اند رو از صفر با Next.js و TypeScript بازنویسی کردم.",
         highlights: [
+          "امتیاز Performance در Lighthouse بعد از بازنویسی از ۴۰ به ۹۸ رسید و Accessibility و Best Practices و SEO هر سه ۱۰۰ شدن",
           "جای کلاس‌کامپوننت‌ها و lifecycle رو App Router، هوک‌ها و دیتافچینگ تایپ‌دار گرفت",
           "PWA نصب‌شدنی با سرویس‌ورکر، کش آفلاین و install prompt",
           "پنل توسعه‌دهنده برای ثبت اپ و پیگیری انتشار",
@@ -82,8 +83,7 @@ export const fa: Dictionary = {
         description:
           "سن ظاهری و وضعیت پوست رو از یه فریم وبکم تخمین می‌زنه. پردازش لندمارک‌های MediaPipe داخل خود مرورگر انجام می‌شه، برای همین تصویر چهره‌ی کسی از دستگاهش بیرون نمی‌ره.",
         stack: ["React", "MediaPipe", "AI"],
-        // TODO: replace with the public Face Age URL once there is one.
-        href: "#",
+        href: "https://getfaceage.com",
         context: "محصول",
         logo: "/images/faceage-96.png",
       },
@@ -128,11 +128,11 @@ export const fa: Dictionary = {
         context: "متن‌باز",
       },
       {
-        title: "Door Lock Shop",
+        title: "SamLock Store",
         description:
           "فروشگاه راست‌به‌چپ قفل و یراق‌آلات، روی Next.js 16 و Payload CMS 3. یه لایه‌ی سرویس تایپ‌دار وسطشونه تا UI مستقیم از CMS کوئری نگیره. کل استک با یه دستور Docker بالا میاد.",
         stack: ["Next.js", "Payload CMS", "PostgreSQL"],
-        href: "https://doorlock-shop.vercel.app/",
+        href: "https://samlockstore.ir",
         context: "متن‌باز",
       },
       {
@@ -164,7 +164,7 @@ export const fa: Dictionary = {
         approach:
           "فرانت‌اند رو از صفر با Next.js نوشتم، PWA کامل با نصب‌پذیری و کش آفلاین پیاده کردم، چند فیچر هوش مصنوعی اضافه کردم و برای پنل توسعه‌دهنده با تیم‌های بک‌اند و دیزاین و محصول جلو رفتم. در طول کار هم مرتب پرفورمنس و ساختار کد رو تمیز می‌کردم.",
         result:
-          "کدبیسی که هم سریع‌تره هم راحت‌تر نگه داشته می‌شه، و الان یکی از اپ‌استورهای جایگزین ایران رو می‌چرخونه؛ با صدها اپ و ۵ میلیون کاربر (اسنپ، دیجی‌کالا، دیوار)، و یه پنل توسعه‌دهنده‌ی فعال.",
+          "امتیاز Performance در Lighthouse از ۴۰ به ۹۸ رسید و Accessibility و Best Practices و SEO هر سه ۱۰۰ شدن. کدبیس حالا راحت‌تر نگه داشته می‌شه و یکی از اپ‌استورهای جایگزین ایران رو می‌چرخونه؛ با صدها اپ و ۵ میلیون کاربر (اسنپ، دیجی‌کالا، دیوار)، و یه پنل توسعه‌دهنده‌ی فعال.",
         stack: ["Next.js", "TypeScript", "PWA"],
         href: "https://sibirani.com",
       },
@@ -218,8 +218,7 @@ export const fa: Dictionary = {
         result:
           "یه محصول تحلیل چهره که داخل مرورگر کار می‌کنه و توی اکوسیستم سیب ایرانی شیپ شد، بدون اینکه عکسی از دستگاه کاربر خارج بشه.",
         stack: ["React", "MediaPipe", "AI"],
-        // TODO: replace with the public Face Age URL once there is one.
-        href: "#",
+        href: "https://getfaceage.com",
       },
       {
         title: "Intelligent Project Manager",
@@ -388,7 +387,7 @@ export const fa: Dictionary = {
         href: "https://github.com/2az2000/Weather-app-native",
       },
       {
-        title: "Door Lock Shop",
+        title: "SamLock Store",
         tagline: "کاتالوگی که آدم غیرفنی هم بتونه بچرخونتش.",
         role: "انفرادی · معماری و پیاده‌سازی",
         problem:
@@ -398,7 +397,7 @@ export const fa: Dictionary = {
         result:
           "فروشگاهی که تیم از پنل ادمین دسته‌بندی و برند و محصول رو مدیریت می‌کنه، sitemap و robots و متادیتاش تولید می‌شه، و یه کلون تازه با یه دستور بالا میاد.",
         stack: ["Next.js", "Payload CMS", "PostgreSQL"],
-        href: "https://doorlock-shop.vercel.app/",
+        href: "https://samlockstore.ir",
       },
       {
         title: "fabioCoffee",

@@ -337,6 +337,7 @@ export const en: Dictionary = {
         description:
           "Iran's alternative app store for iOS and Android, distributing lightweight WebView apps without an Apple ID. The old codebase was built on React class components; I rebuilt the whole frontend from scratch in Next.js and TypeScript.",
         highlights: [
+          "Lighthouse Performance from 40 to 98 after the rebuild, with 100 in Accessibility, Best Practices and SEO",
           "App Router, hooks and typed data fetching in place of class components and lifecycle methods",
           "Installable PWA with a service worker, offline caching and install prompts",
           "Developer portal where local publishers submit apps and track releases",
@@ -371,8 +372,7 @@ export const en: Dictionary = {
         description:
           "Estimates apparent age and skin condition from a single webcam frame. MediaPipe landmark inference runs inside the browser, so nobody's face leaves their device.",
         stack: ["React", "MediaPipe", "AI"],
-        // TODO: replace with the public Face Age URL once there is one.
-        href: "#",
+        href: "https://getfaceage.com",
         context: "Product",
         logo: "/images/faceage-96.png",
       },
@@ -417,11 +417,11 @@ export const en: Dictionary = {
         context: "Open source",
       },
       {
-        title: "Door Lock Shop",
+        title: "SamLock Store",
         description:
           "A Persian RTL storefront for locks and door hardware, on Next.js 16 and Payload CMS 3. A typed service layer sits between them so the UI never queries the CMS directly, and the whole stack comes up with one Docker command.",
         stack: ["Next.js", "Payload CMS", "PostgreSQL"],
-        href: "https://doorlock-shop.vercel.app/",
+        href: "https://samlockstore.ir",
         context: "Open source",
       },
       {
@@ -453,7 +453,7 @@ export const en: Dictionary = {
         approach:
           "I rewrote the frontend from scratch in Next.js, built full PWA support with install prompts and offline caching, added several AI features, and worked with the backend, design and product teams on the developer portal. Performance and code structure got cleaned up along the way.",
         result:
-          "A codebase that is faster and easier to maintain, now running one of Iran's alternative app stores: hundreds of apps, 5M users, Snapp and Digikala and Divar among them, and an active developer portal.",
+          "Lighthouse Performance went from 40 to 98, with 100 in Accessibility, Best Practices and SEO. The codebase is easier to maintain and now runs one of Iran's alternative app stores: hundreds of apps, 5M users, Snapp and Digikala and Divar among them, and an active developer portal.",
         stack: ["Next.js", "TypeScript", "PWA"],
         href: "https://sibirani.com",
       },
@@ -507,8 +507,7 @@ export const en: Dictionary = {
         result:
           "An in-browser face analysis product shipped inside the Sib Irani ecosystem, with no image ever leaving the user's device.",
         stack: ["React", "MediaPipe", "AI"],
-        // TODO: replace with the public Face Age URL once there is one.
-        href: "#",
+        href: "https://getfaceage.com",
       },
       {
         title: "Intelligent Project Manager",
@@ -677,7 +676,7 @@ export const en: Dictionary = {
         href: "https://github.com/2az2000/Weather-app-native",
       },
       {
-        title: "Door Lock Shop",
+        title: "SamLock Store",
         tagline: "A catalogue someone non-technical can actually run.",
         role: "Solo · architecture and implementation",
         problem:
@@ -687,7 +686,7 @@ export const en: Dictionary = {
         result:
           "A storefront where the team manages categories, brands and products from the admin panel, with sitemap, robots and metadata generated, and a fresh clone that comes up with one command.",
         stack: ["Next.js", "Payload CMS", "PostgreSQL"],
-        href: "https://doorlock-shop.vercel.app/",
+        href: "https://samlockstore.ir",
       },
       {
         title: "fabioCoffee",

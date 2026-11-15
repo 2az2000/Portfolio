@@ -54,7 +54,7 @@ body{
   width:210mm;
   min-height:297mm;
   margin:0 auto;
-  padding:7mm 13mm 4mm;
+  padding:7mm 13mm 2.5mm;
   background:#ffffff;
 }
 
@@ -156,13 +156,13 @@ li::before{
         <h3>Mar 2025 - Present — Sib Irani, Tehran</h3>
         <p class="role"><b>Frontend Developer</b>, responsible for the app store frontend and its AI products</p>
         <ul>
-          <li>Rebuilt the Sib Irani app store from scratch in Next.js and TypeScript, removing unused and harmful code from 70%+ of the legacy codebase; it serves 5M users and 100+ apps as a full PWA with offline caching.</li>
-          <li>Cleaned up 100% of the Brookli codebase in the refactor phase, clearing the bug backlog before 2 major upgrades: React 18 to 19 and Material UI 4 to 9 (JSS/makeStyles to Emotion).</li>
+          <li>Rebuilt the Sib Irani app store from scratch in Next.js and TypeScript, raising Lighthouse Performance from 40 to 98 with 100 in Accessibility, Best Practices and SEO; it serves 5M users and 100+ apps.</li>
+          <li>Cleaned up 100% of the Brookli codebase in the refactor phase, then led 2 major upgrades: React 18 to 19 and Material UI 4 to 9.</li>
           <li>Shipped 2 AI meal-logging modes in Brookli, photo and voice, both writing to the same meal record.</li>
-          <li>Built Face Age, in-browser AI facial analysis on MediaPipe, and improved its performance and UX by tuning model loading; 0 images leave the device.</li>
-          <li>Delivered the developer portal dashboards publishers use to submit, review and manage apps, across backend, design and product teams.</li>
-          <li>Owned releases across 3 environments (staging, pre-production, production): versioning, CI/CD and testing with Jest, React Testing Library, Playwright and Cypress.</li>
-          <li>Built a shared React component and PWA layer reused in 2 products (Sib Irani, Sib Bazar); profiled rendering and API flow to cut load times.</li>
+          <li>Built Face Age, in-browser AI facial analysis on MediaPipe (0 images leave the device), and improved its performance and UX.</li>
+          <li>Delivered the developer portal dashboards publishers use to submit, review and manage their apps.</li>
+          <li>Owned releases across 3 environments (staging, pre-production, production): versioning, CI/CD, and Jest, Playwright and Cypress tests.</li>
+          <li>Removed unused and harmful code from 70%+ of the legacy codebase, and built a shared React component and PWA layer reused in 2 products (Sib Irani, Sib Bazar).</li>
         </ul>
       </article>
 
@@ -191,26 +191,33 @@ li::before{
       </article>
 
       <article class="entry">
-        <h3>Door Lock Shop — doorlock-shop.vercel.app</h3>
+        <h3>SamLock Store — samlockstore.ir</h3>
         <p class="role"><b>Next.js 16, Payload CMS 3, PostgreSQL, Docker</b> | github.com/2az2000/door-lock-shop</p>
         <ul>
-          <li>Implemented complete technical SEO: 4 schema.org JSON-LD types (Organization, Product, Article, BreadcrumbList), a dynamic sitemap of every category, product and article, robots.txt, and canonical and Open Graph metadata.</li>
-          <li>Persian RTL storefront with per-page SEO fields in Payload CMS, a typed service layer as the only path to the CMS, and 1 Docker command to start the stack.</li>
+          <li>Implemented complete technical SEO: 4 schema.org JSON-LD types (Organization, Product, Article, BreadcrumbList), a dynamic sitemap of every category, product and article, robots.txt, canonical and Open Graph metadata, and per-page SEO fields in Payload CMS.</li>
+          <li>Persian RTL storefront; a typed service layer is the only path to the CMS, and 1 Docker command starts the stack.</li>
         </ul>
       </article>
 
       <article class="entry also">
         <h3>Sib Irani products — sibirani.com</h3>
         <ul>
-          <li><b>Sib Irani</b>: iOS and Android app store with 100+ apps and 5M users; Next.js, TypeScript, PWA.</li>
+          <li><b>Sib Irani</b>: iOS and Android app store, 100+ apps and 5M users; Lighthouse Performance 40 to 98 after the Next.js rebuild.</li>
           <li><b>Brookli</b> (app.brookliapp.com): calorie-tracking PWA moved to React 19, Material UI 9 and Emotion.</li>
-          <li><b>Face Age</b>: on-device age and skin analysis from 1 webcam frame; React, MediaPipe.</li>
+          <li><b>Face Age</b> (getfaceage.com): on-device age and skin analysis from 1 webcam frame; React, MediaPipe.</li>
         </ul>
       </article>
 
       <article class="entry also">
         <h3>Also built</h3>
-        <p class="role"><b>AURA</b> (3D product page; headphone built in code with Three.js and GLSL, adaptive quality); <b>Aurelis Watch</b> (CSS/SVG watch on live time, 27-build configurator); <b>smartShop</b> (Next.js 15, server actions, Prisma, Clerk); <b>Sib Bazar</b> (iOS store, Adhoc signing); <b>Weather</b> (React Native, offline cache); <b>fabioCoffee</b> (Next.js, Express.js, Prisma); <b>Diamond Laundry</b> (React, Vite).</p>
+        <ul>
+          <li><b>AURA</b> (aura-mu-amirali.vercel.app): 3D product page; headphone built in code with Three.js and GLSL, adaptive quality.</li>
+          <li><b>Aurelis Watch</b> (watch-beta-amirali.vercel.app): CSS/SVG watch on live time, 27-build configurator, Next.js Server Action.</li>
+          <li><b>smartShop</b> (github.com/2az2000/smartShop): Next.js 15 store with parallel and intercepting routes, server actions, Prisma, Clerk.</li>
+          <li><b>Sib Bazar</b> (sibbazar.com): iOS store that installs apps with no Apple ID via Adhoc signing; React, TypeScript, PWA.</li>
+          <li><b>Weather</b> (github.com/2az2000/Weather-app-native): React Native app, 7 feature slices in clean architecture, offline cache.</li>
+          <li><b>fabioCoffee</b> (fabio-coffee-frontend.vercel.app): ordering menu and admin panel on 1 schema; Next.js, Express.js, Prisma.</li>
+        </ul>
       </article>
     </section>
 
